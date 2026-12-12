@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toàn & Bình: 1 năm, quà hơi trễ</title>
+<meta name="theme-color" content="#16213A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Great+Vibes&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><style>#gate{display:none!important}body.locked{overflow:auto!important}.envelope__letter{grid-template-rows:1fr!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="locked">
+
+<!-- Màn mở quà -->
+<div id="gate" class="gate">
+  <div class="gate__glow" aria-hidden="true"></div>
+  <div class="gate__stars" aria-hidden="true"></div>
+  <div class="gate__flash" aria-hidden="true"></div>
+  <div class="gate__inner">
+    <svg class="tree" viewBox="0 0 200 244" width="210" height="256" aria-hidden="true" focusable="false">
+      <defs><radialGradient id="starGlow"><stop offset="0" stop-color="#fff6c8"/><stop offset="1" stop-color="#F2C46D" stop-opacity="0"/></radialGradient></defs>
+      <rect x="89" y="206" width="22" height="30" rx="3" fill="#6b4426"/>
+      <polygon points="100,26 152,104 48,104" fill="#1f6b45"/>
+      <polygon points="100,62 168,152 32,152" fill="#27804f"/>
+      <polygon points="100,108 186,208 14,208" fill="#1d5f3d"/>
+      <path d="M58,96 Q100,114 142,96 M42,144 Q100,166 158,144 M26,198 Q100,224 174,198" fill="none" stroke="#F2C46D" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+      <circle class="bulb" cx="100" cy="52" r="5.5" fill="#d7263d" style="--d:0.00s"/>
+      <circle class="bulb" cx="82" cy="84" r="5.5" fill="#F2C46D" style="--d:0.37s"/>
+      <circle class="bulb" cx="122" cy="88" r="5.5" fill="#d7263d" style="--d:0.74s"/>
+      <circle class="bulb" cx="68" cy="128" r="5.5" fill="#F7B2C7" style="--d:1.11s"/>
+      <circle class="bulb" cx="100" cy="120" r="5.5" fill="#d7263d" style="--d:1.48s"/>
+      <circle class="bulb" cx="134" cy="132" r="5.5" fill="#F2C46D" style="--d:1.85s"/>
+      <circle class="bulb" cx="150" cy="138" r="5.5" fill="#fff" style="--d:0.22s"/>
+      <circle class="bulb" cx="52" cy="172" r="5.5" fill="#d7263d" style="--d:0.59s"/>
+      <circle class="bulb" cx="84" cy="168" r="5.5" fill="#F2C46D" style="--d:0.96s"/>
+      <circle class="bulb" cx="116" cy="176" r="5.5" fill="#F7B2C7" style="--d:1.33s"/>
+      <circle class="bulb" cx="150" cy="170" r="5.5" fill="#d7263d" style="--d:1.70s"/>
+      <circle class="bulb" cx="170" cy="196" r="5.5" fill="#F2C46D" style="--d:0.07s"/>
+      <circle class="bulb" cx="32" cy="196" r="5.5" fill="#F7B2C7" style="--d:0.44s"/>
+      <circle class="bulb" cx="100" cy="196" r="5.5" fill="#d7263d" style="--d:0.81s"/>
+      <circle class="bulb" cx="66" cy="200" r="5.5" fill="#fff" style="--d:1.18s"/>
+      <circle class="bulb" cx="136" cy="200" r="5.5" fill="#d7263d" style="--d:1.55s"/>
+      <g class="tree__star"><circle cx="100" cy="22" r="26" fill="url(#starGlow)"/>
+        <polygon points="100,4 106,18 122,19 110,29 114,45 100,36 86,45 90,29 78,19 94,18" fill="#F2C46D" stroke="#fff3c0" stroke-width="1.5" stroke-linejoin="round"/></g>
+    </svg>
+    <button class="gift" type="button" aria-label="Mở quà anni trễ">
+      <span class="gift__lid"><span class="gift__bow"></span></span>
+      <span class="gift__box"></span>
+    </button>
+    <h1 class="gate__title">Quà anni trễ</h1>
+    <p class="gate__hint">Cưng bấm vào hộp để mở. Nhớ bật loa nha.</p>
+  </div>
+</div>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<button id="music" class="music" type="button" aria-pressed="false" aria-label="Bật hoặc tắt nhạc">
+  <span class="music__icon" aria-hidden="true">♪</span><span class="music__text">Nhạc: tắt</span>
+</button>
+
+<main>
+  <!-- Hero -->
+  <header class="hero" id="hero">
+    <div class="lights" aria-hidden="true"></div>
+    <div class="hero__photo"><img src="img/hero-restaurant.webp" width="1600" height="1200" alt="Bình ngồi trong quán có trang trí Noel, hai ngón tay chỉ vào má và mỉm cười"></div>
+    <div class="hero__text">
+      <p class="hero__names">Toàn &amp; Bình</p>
+      <h2 class="hero__title">Một năm rồi, cưng ơi.</h2>
+      <p class="hero__sub">Anni 7 tháng 12. Quà đến hơi trễ, tôi mong cô bỏ qua cho tôi.</p>
+    </div>
+  </header>
+
+  <!-- Đồng hồ -->
+  <section class="clock" id="counter" aria-labelledby="clock-h">
+    <h2 id="clock-h" class="section-title">Toàn và Bình đã bên nhau</h2>
+    <div class="clock__grid" id="clock" role="timer" aria-live="off">
+      <div class="clock__cell"><span class="clock__num" data-u="days">0</span><span class="clock__label">ngày</span></div>
+      <div class="clock__cell"><span class="clock__num" data-u="hours">0</span><span class="clock__label">giờ</span></div>
+      <div class="clock__cell"><span class="clock__num" data-u="minutes">0</span><span class="clock__label">phút</span></div>
+      <div class="clock__cell"><span class="clock__num" data-u="seconds">0</span><span class="clock__label">giây</span></div>
+    </div>
+    <p class="clock__note">Tính từ 7 tháng 12 năm 2025, và vẫn đang chạy.</p>
+  </section>
+
+  <!-- Hai đứa -->
+  <section class="together" id="together" aria-labelledby="together-h">
+    <h2 id="together-h" class="section-title">Ở Sài Gòn với nhau</h2>
+    <p class="section-lead">Một năm không đi đâu xa. Ăn, đi chơi, tặng quà nhau, rồi đội mấy cái mũ ngố vô chụp hình.</p>
+    <div class="polaroids">
+      <figure class="polaroid reveal" style="--r:-2.5deg">
+        <button type="button" class="polaroid__btn" data-full="img/zootopia.webp" data-alt="Toàn đội mũ cáo Nick, Bình đội mũ thỏ Judy, chụp trước gương">
+          <img src="img/zootopia.webp" width="1050" height="1400" loading="lazy" alt="Toàn đội mũ cáo Nick, Bình đội mũ thỏ Judy, chụp trước gương">
+        </button>
+        <figcaption>Cáo Nick và thỏ Judy. Đội vô là nhập vai luôn.</figcaption>
+      </figure>
+      <figure class="polaroid reveal" style="--r:2deg">
+        <button type="button" class="polaroid__btn" data-full="img/bunny-red.webp" data-alt="Toàn đeo kính đen, Bình đội bờm tai thỏ đỏ, chụp trước gương">
+          <img src="img/bunny-red.webp" width="1023" height="1400" loading="lazy" alt="Toàn đeo kính đen, Bình đội bờm tai thỏ đỏ, chụp trước gương">
+        </button>
+        <figcaption>Kính đen của Hẻo Tòn, bờm thỏ của Thanks Bình. Ai cũng thấy mình ngầu.</figcaption>
+      </figure>
+      <figure class="polaroid reveal" style="--r:-1.5deg">
+        <button type="button" class="polaroid__btn" data-full="img/berets.webp" data-alt="Toàn đội mũ nồi cam có dấu chân mèo, Bình đội mũ nồi xanh có củ cà rốt">
+          <img src="img/berets.webp" width="1003" height="1400" loading="lazy" alt="Toàn đội mũ nồi cam có dấu chân mèo, Bình đội mũ nồi xanh có củ cà rốt">
+        </button>
+        <figcaption>Mũ nồi chân mèo và mũ nồi cà rốt.</figcaption>
+      </figure>
+      <figure class="polaroid reveal" style="--r:3deg">
+        <button type="button" class="polaroid__btn" data-full="img/photobooth-wood.webp" data-alt="Toàn và Bình chụp photobooth, Bình tựa đầu vào vai Toàn">
+          <img src="img/photobooth-wood.webp" width="933" height="1400" loading="lazy" alt="Toàn và Bình chụp photobooth, Bình tựa đầu vào vai Toàn">
+        </button>
+        <figcaption>Tấm nghiêm túc hiếm hoi.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Bình -->
+  <section class="binh" id="binh" aria-labelledby="binh-h">
+    <h2 id="binh-h" class="section-title">Người đàn bà của tôi</h2>
+    <p class="section-lead">Ảnh của cô, tôi lưu hết. Vuốt ngang để xem.</p>
+    <div class="strip" tabindex="0" aria-label="Ảnh của Bình, vuốt ngang để xem">
+      <figure class="strip__item"><img src="img/bouquet.webp" width="788" height="1400" loading="lazy" alt="Bó hoa làm từ nhiều gương mặt Bình trên nền hồng"><figcaption>Bó hoa phiên bản nhiều Bình.</figcaption></figure>
+      <figure class="strip__item"><img src="img/birthday.webp" width="1050" height="1400" loading="lazy" alt="Bình chống cằm cạnh bánh sinh nhật số 25 và bó hoa xanh"><figcaption>Sinh nhật 25 tuổi, 22 tháng 10.</figcaption></figure>
+      <figure class="strip__item"><img src="img/window.webp" width="1050" height="1400" loading="lazy" alt="Bình ngồi cạnh cửa sổ gỗ, trên bàn có chiếc máy ảnh nhỏ"><figcaption>Góc cửa sổ, ánh sáng đẹp sẵn.</figcaption></figure>
+      <figure class="strip__item"><img src="img/concert.webp" width="830" height="1400" loading="lazy" alt="Bình cầm lightstick, chu môi đứng cạnh tấm standee Sehun"><figcaption>Đi concert là phải có lightstick.</figcaption></figure>
+      <figure class="strip__item strip__item--sep"><img src="img/nb-temple-portrait.webp" width="1050" height="1400" loading="lazy" alt="Bình khoanh tay trên thuyền, phía sau là ngôi đình giữa núi đá và mặt hồ"><figcaption>Ninh Bình, đi với bạn. Ông xã không đi nên chỉ biết xem ảnh.</figcaption></figure>
+      <figure class="strip__item"><img src="img/nb-boat.webp" width="1050" height="1400" loading="lazy" alt="Bình ngồi trên thuyền nhìn sang bên, phía sau là ngôi đình giữa hồ"><figcaption>Ngồi thuyền ngắm đình.</figcaption></figure>
+      <figure class="strip__item"><img src="img/nb-bike.webp" width="1050" height="1400" loading="lazy" alt="Bình đứng cạnh chiếc xe đạp có giỏ cam bên hồ xanh"><figcaption>Xe đạp giỏ cam.</figcaption></figure>
+      <figure class="strip__item"><img src="img/nb-stones.webp" width="1050" height="1400" loading="lazy" alt="Bình đứng trên bãi đá cuội bên hồ lúc hoàng hôn"><figcaption>Hoàng hôn trên bãi đá.</figcaption></figure>
+      <figure class="strip__item"><img src="img/nb-path.webp" width="1050" height="1400" loading="lazy" alt="Bình cười tươi đi dọc lối đi bên hồ dưới tán cây"><figcaption>Cười tươi nhất cái hồ.</figcaption></figure>
+      <figure class="strip__item"><img src="img/nb-baidinh-night.webp" width="1050" height="1400" loading="lazy" alt="Bình đi trước ngôi chùa gỗ sáng đèn vào ban đêm"><figcaption>Chùa Bái Đính ban đêm.</figcaption></figure>
+      <figure class="strip__item"><img src="img/nb-cliff.webp" width="1050" height="1400" loading="lazy" alt="Bình nghiêng đầu trước vách núi đá và mặt nước xanh"><figcaption>Nghiêng đầu trước vách núi.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Thư -->
+  <section class="letter" id="letter" aria-labelledby="letter-h">
+    <h2 id="letter-h" class="section-title">Có thư cho Thanh Bình</h2>
+    <div class="envelope">
+      <button type="button" class="envelope__btn" aria-expanded="false" aria-controls="letter-body">
+        <span class="envelope__flap" aria-hidden="true"></span>
+        <span class="envelope__label">Bấm để mở thư</span>
+      </button>
+      <div class="envelope__letter" id="letter-body">
+        <div class="envelope__paper">
+          <p>Gửi đối tác của tui,</p>
+          <p>Quà anni trễ nè. Oxa biết là trễ rồi. Nhưng cái này oxa tự làm, nên mất thời gian hơn đi mua.</p>
+          <p>Một năm qua tụi mình đâu có đi đâu xa. Chủ yếu là ở Sài Gòn, đi ăn, đi chơi, tặng quà nhau, rồi đội mấy cái mũ ngố vô chụp hình. Ông xã thấy vậy là đủ vui rồi.</p>
+          <p>Nhưng nếu được thì tui muốn đi du lịch cùng em nhá.</p>
+          <p>Năm nay trễ, năm sau ông xã hứa đúng ngày. Chắc vậy.</p>
+          <p>Anni vui vẻ nha bà xã. Noel này nhớ mặc ấm và bên tôi.</p>
+          <p class="envelope__sign">Người đẹp trai hơn Oh Se Hun<br><span>Toàn</span></p>
+          <button type="button" class="hearts-btn" id="hearts">Thả tim</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p class="footer__noel" id="noel-text">Noel sắp tới rồi.</p>
+  <p class="footer__sign">Toàn &amp; Bình, 7.12</p>
+</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="Xem ảnh lớn">
+  <form method="dialog"><button class="lightbox__close" aria-label="Đóng ảnh">Đóng</button></form>
+  <img alt="">
+</dialog>
+
+<script src="js/counter.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
